@@ -1,6 +1,6 @@
 <div align="center">
 
-# Muhammad Ijaz Hasha (`p0k1y`)
+# Muhammad Ijaz Hasha
 
 **Applied Software Engineering student building practical web & Python apps, with hands-on work in security monitoring and Linux workflows.**
 
