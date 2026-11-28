@@ -21,7 +21,7 @@ I am a D3 Applied Software Engineering (*Rekayasa Perangkat Lunak Aplikasi*) stu
 | Field | Details |
 | :--- | :--- |
 | **Based In** | Indonesia |
-| **Studying** | D3 Applied Software Engineering (RPLA) |
+| **Studying** | D3 Rekayasa Perangkat Lunak Aplikasi (RPLA) |
 | **Building** | `yandere-security-assistant`, `tubes-PBW`, `sage` |
 | **Focus** | Web & backend engineering, databases, security monitoring concepts |
 | **Reach Me** | `linkedin.com/in/muhammad-i-jaz-hasha-1380ab38b` |
