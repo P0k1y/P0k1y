@@ -1,24 +1,80 @@
-# Hi, I'm Muhammad Ijaz Hasha (`p0k1y`) 👋
+<div align="center">
 
-Application Software Engineering (*D3 Rekayasa Perangkat Lunak Aplikasi*) student focused on building practical applications, backend/web systems, and security-minded tools.
+# Muhammad Ijaz Hasha (`p0k1y`)
 
-- 🔗 **LinkedIn:** `https://www.linkedin.com/in/muhammad-i-jaz-hasha-1380ab38b/`
-- 💻 **Focus Areas:** Python, Web Applications (Laravel/PHP, FastAPI/JS), Relational & NoSQL Databases, System & Security Fundamentals
+**Applied Software Engineering student building practical web & Python apps, with hands-on work in security monitoring and Linux workflows.**
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square)]([LINK_LINKEDIN_KAMU])
+[![GitHub](https://img.shields.io/badge/GitHub-p0k1y-181717?style=flat-square)](https://github.com/p0k1y)
+![Location](https://img.shields.io/badge/Based%20In-Indonesia-2b3137?style=flat-square)
 
-## 🛠️ Core Stack & Tools
+[About](#about) • [Featured Work](#featured-work) • [Also Building](#also-building) • [Public Repositories](#public-repositories) • [Stack](#stack)
 
-- **Languages:** Python, PHP, Java, SQL, JavaScript
-- **Frameworks & Web:** Laravel, FastAPI, Vite
-- **Databases:** MySQL, PostgreSQL, MongoDB
-- **Environment & Tooling:** Git, Linux & Windows workflows, Docker/Podman, REST APIs
+</div>
 
 ---
 
-## 📌 Featured Projects
+## About
 
-- **Yandere Security Assistant** — Modular Python desktop security monitoring simulator with threat scoring (`0–100`), log parsing, and character state feedback.
-- **Multi-Service Web & Application Projects** — Full-stack academic and personal builds integrating backend APIs, databases, and interactive interfaces.
+I am a D3 Applied Software Engineering (*Rekayasa Perangkat Lunak Aplikasi*) student building full-stack web applications, backend services, and modular Python tools across Linux and Windows environments.
 
-> *All public repositories follow clean commit practices and keep secrets or `.env` files out of version control.*
+| Field | Details |
+| :--- | :--- |
+| **Based In** | Indonesia |
+| **Studying** | D3 Applied Software Engineering (RPLA) |
+| **Building** | `yandere-security-assistant`, `tubes-PBW`, `sage` |
+| **Focus** | Web & backend engineering, databases, security monitoring concepts |
+| **Reach Me** | `[LINK_LINKEDIN_KAMU]` |
+
+> **Rule of thumb:** Keep secrets out of version control, test core logic before adding polish, and document trade-offs clearly.
+
+---
+
+## Featured Work
+
+<details>
+<summary><strong>Yandere Security Assistant</strong> — Modular Python security monitoring simulator & desktop UI</summary>
+
+- **What it does:** Simulates and parses security events, computes a dynamic threat score (`0–100`) with cooldown handling, maps character states (`CALM`, `ALERT`, `OVERPROTECTIVE`), and pairs responses with defensive mitigation tips.
+- **Stack:** Python, Tkinter, Pillow, `python-dotenv`, `unittest`.
+- **Ethics:** Uses simulated events and sample logs (`data/sample_auth.log`) without invasive monitoring.
+
+</details>
+
+<details>
+<summary><strong>tubes-PBW</strong> — Multi-service Laravel application architecture</summary>
+
+- **What it does:** Structured around separate `backend`, `frontend`, `service-notifikasi`, and `Bengkelku` components for modular web application workflows.
+- **Stack:** PHP, Laravel, relational database & API integrations.
+
+</details>
+
+---
+
+## Also Building
+
+| Project | What It Is | Status |
+| :--- | :--- | :--- |
+| **sage** | Full-stack agricultural intelligence web app (FastAPI backend + Vite frontend) with an interactive world map, slide-out assistant panel, and EN/ZH/ID localization. | In development |
+| **KantinKita** | Multi-part Laravel web application integrating PostgreSQL, role-based access, payment flow, interactive maps, and messaging. | Built & tested |
+
+---
+
+## Public Repositories
+
+| Repository | What It Shows | Stack |
+| :--- | :--- | :--- |
+| [`yandere-security-assistant`](https://github.com/p0k1y/yandere-security-assistant) | Threat scoring state engine, log parser, persona fallback, and Tkinter GUI. | Python • Tkinter • Pillow |
+| [`tubes-PBW`](https://github.com/p0k1y/tubes-PBW) | Multi-service web application split across dedicated modules. | PHP • Laravel • SQL |
+| [`sage`](https://github.com/p0k1y/sage) | Agricultural intelligence platform with map UI and multilingual support. | Python • FastAPI • Vite |
+
+---
+
+## Stack
+
+| Area | Tools & Technologies |
+| :--- | :--- |
+| **Languages** | Python, PHP, Java, SQL, JavaScript |
+| **Web & Backend** | Laravel, FastAPI, Vite, REST APIs |
+| **Databases** | MySQL, PostgreSQL, MongoDB |
+| **OS & Tooling** | Linux (Fedora / Zorin / Kali), Windows, Git, Podman, Neovim |
