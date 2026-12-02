@@ -1,7 +1,8 @@
 <div align="center">
-<img src="https://i.pinimg.com/1200x/a0/d7/dd/a0d7dd5fa3aaa4bf789a10f7320d74a3.jpg" alt="Sorasaki Hina" width="200" />
 
 # Muhammad Ijaz Hasha
+
+<img src="https://i.pinimg.com/1200x/a0/d7/dd/a0d7dd5fa3aaa4bf789a10f7320d74a3.jpg" alt="Sorasaki Hina" width="200" />
 
 **Applied Software Engineering student building practical web & Python apps, with hands-on work in security monitoring and Linux workflows.**
 
