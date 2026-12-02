@@ -16,7 +16,17 @@
 
 ## About
 
-I am a D3 Applied Software Engineering (*Rekayasa Perangkat Lunak Aplikasi*) student building full-stack web applications, backend services, and modular Python tools across Linux and Windows environments.
+<table>
+  <tr>
+    <td width="68%" valign="top">
+      I am a D3 Applied Software Engineering (<em>Rekayasa Perangkat Lunak Aplikasi</em>) student building full-stack web applications, backend services, and modular Python tools across Linux and Windows environments.<br><br>
+      <blockquote><strong>Rule of thumb:</strong> Keep secrets out of version control, test core logic before adding polish, and document trade-offs clearly.</blockquote>
+    </td>
+    <td width="32%" align="center" valign="middle">
+      <img src="https://tenor.com/view/hina-hina-sorasaki-glare-blue-archive-gif-11336969109557071643" alt="Sorasaki Hina" width="200" />
+    </td>
+  </tr>
+</table>
 
 | Field | Details |
 | :--- | :--- |
@@ -24,8 +34,6 @@ I am a D3 Applied Software Engineering (*Rekayasa Perangkat Lunak Aplikasi*) stu
 | **Studying** | D3 Rekayasa Perangkat Lunak Aplikasi (RPLA) |
 | **Building** | `yandere-security-assistant`, `tubes-PBW`, `sage` |
 | **Focus** | Web & backend engineering, databases, security monitoring concepts |
-
-> **Rule of thumb:** Keep secrets out of version control, test core logic before adding polish, and document trade-offs clearly.
 
 ---
 
