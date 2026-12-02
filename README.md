@@ -23,7 +23,7 @@
       <blockquote><strong>Rule of thumb:</strong> Keep secrets out of version control, test core logic before adding polish, and document trade-offs clearly.</blockquote>
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="https://tenor.com/view/hina-hina-sorasaki-glare-blue-archive-gif-11336969109557071643" alt="Sorasaki Hina" width="200" />
+      <img src="https://media1.tenor.com/m/nVUBVty5zxsAAAAd/hina-hina-sorasaki.gif" alt="Sorasaki Hina" width="200" />
     </td>
   </tr>
 </table>
