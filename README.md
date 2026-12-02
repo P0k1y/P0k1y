@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://media1.tenor.com/m/nVUBVty5zxsAAAAd/hina-hina-sorasaki.gif" alt="Sorasaki Hina" width="200" />
+<img src="https://i.pinimg.com/1200x/a0/d7/dd/a0d7dd5fa3aaa4bf789a10f7320d74a3.jpg" alt="Sorasaki Hina" width="200" />
 
 # Muhammad Ijaz Hasha
 
