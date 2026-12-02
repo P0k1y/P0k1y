@@ -1,8 +1,6 @@
 <div align="center">
 
-# Muhammad Ijaz Hasha
-
-<img src="https://i.pinimg.com/1200x/a0/d7/dd/a0d7dd5fa3aaa4bf789a10f7320d74a3.jpg" alt="Sorasaki Hina" width="200" />
+<img src="assets/header-banner.png" alt="Muhammad Ijaz Hasha" width="100%" />
 
 **Applied Software Engineering student building practical web & Python apps, with hands-on work in security monitoring and Linux workflows.**
 
@@ -18,12 +16,16 @@
 
 ## About
 
+I am a D3 Applied Software Engineering (*Rekayasa Perangkat Lunak Aplikasi*) student building full-stack web applications, backend services, and modular Python tools across Linux and Windows environments.
+
 | Field | Details |
 | :--- | :--- |
 | **Based In** | Indonesia |
 | **Studying** | D3 Rekayasa Perangkat Lunak Aplikasi (RPLA) |
 | **Building** | `yandere-security-assistant`, `tubes-PBW`, `sage` |
 | **Focus** | Web & backend engineering, databases, security monitoring concepts |
+
+> **Rule of thumb:** Keep secrets out of version control, test core logic before adding polish, and document trade-offs clearly.
 
 ---
 
