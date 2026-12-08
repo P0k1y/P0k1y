@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/1200x/a0/d7/dd/a0d7dd5fa3aaa4bf789a10f7320d74a3.jpg" alt="Muhammad Ijaz Hasha" width="100%" />
+<!-- <img src="https://i.pinimg.com/1200x/a0/d7/dd/a0d7dd5fa3aaa4bf789a10f7320d74a3.jpg" alt="Muhammad Ijaz Hasha" width="100%" /> -->
 
 # Muhammad Ijaz Hasha
 
